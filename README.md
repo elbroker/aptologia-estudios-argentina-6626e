@@ -1,4 +1,4 @@
-# Estudios de vivienda: Argentina (2423 estudios abiertos de Aptología)
+# Estudios de vivienda: Argentina (2424 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-argentina-6626e/
 
@@ -2262,6 +2262,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en San Isidro (Argentina) vs Tigre (Argentina): Tigre (Argentina) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-san-isidro-vs-tigre.html) | <https://www.aptologia.com/estudios/comparar-venta-san-isidro-vs-tigre> |
 | [Venta en San Isidro (Argentina) vs Trofa (Portugal): Trofa (Portugal) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-san-isidro-ar-vs-trofa-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-san-isidro-ar-vs-trofa-pt> |
 | [Venta en San Isidro (Argentina) vs Valongo (Portugal): Valongo (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-san-isidro-ar-vs-valongo-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-san-isidro-ar-vs-valongo-pt> |
+| [Venta en San Isidro (Argentina) vs Vannes (Francia): Vannes (Francia) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-san-isidro-ar-vs-vannes-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-san-isidro-ar-vs-vannes-fr> |
 | [Venta en San Isidro (Argentina) vs Vieira do Minho (Portugal): Vieira do Minho (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-san-isidro-ar-vs-vieira-do-minho-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-san-isidro-ar-vs-vieira-do-minho-pt> |
 | [Venta en San Isidro (Argentina) vs Vila Franca de Xira (Portugal): Vila Franca de Xira (Portugal) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-san-isidro-ar-vs-vila-franca-de-xira-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-san-isidro-ar-vs-vila-franca-de-xira-pt> |
 | [Venta en San Isidro (Argentina) vs Viseu (Portugal): Viseu (Portugal) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-san-isidro-ar-vs-viseu-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-san-isidro-ar-vs-viseu-pt> |
