@@ -1,4 +1,4 @@
-# Estudios de vivienda: Argentina (4314 estudios abiertos de Aptología)
+# Estudios de vivienda: Argentina (4315 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-argentina-6626e/
 
@@ -1413,6 +1413,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Confluencia (Argentina) vs Melilla (España): Melilla (España) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-confluencia-ar-vs-melilla-es.html) | <https://www.aptologia.com/estudios/comparar-venta-confluencia-ar-vs-melilla-es> |
 | [Venta en Confluencia (Argentina) vs Metz (Francia): Metz (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-confluencia-ar-vs-metz-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-confluencia-ar-vs-metz-fr> |
 | [Venta en Confluencia (Argentina) vs Montijo (Portugal): Montijo (Portugal) es 3,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-confluencia-ar-vs-montijo-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-confluencia-ar-vs-montijo-pt> |
+| [Venta en Confluencia (Argentina) vs Málaga (España): Málaga (España) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-confluencia-ar-vs-malaga-es.html) | <https://www.aptologia.com/estudios/comparar-venta-confluencia-ar-vs-malaga-es> |
 | [Venta en Confluencia (Argentina) vs New Westminster (Canadá): New Westminster (Canadá) es 3,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-confluencia-ar-vs-new-westminster-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-confluencia-ar-vs-new-westminster-ca> |
 | [Venta en Confluencia (Argentina) vs North Vancouver (Canadá): North Vancouver (Canadá) es 5,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-confluencia-ar-vs-north-vancouver-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-confluencia-ar-vs-north-vancouver-ca> |
 | [Venta en Confluencia (Argentina) vs Odemira (Portugal): Odemira (Portugal) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-confluencia-ar-vs-odemira-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-confluencia-ar-vs-odemira-pt> |
