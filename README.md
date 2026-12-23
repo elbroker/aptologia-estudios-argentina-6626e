@@ -1,4 +1,4 @@
-# Estudios de vivienda: Argentina (4311 estudios abiertos de Aptología)
+# Estudios de vivienda: Argentina (4312 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-argentina-6626e/
 
@@ -4182,6 +4182,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en San Vicente (Argentina) vs Strasbourg (Francia): Strasbourg (Francia) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-san-vicente-ar-vs-strasbourg-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-san-vicente-ar-vs-strasbourg-fr> |
 | [Venta en San Vicente (Argentina) vs São José (Brasil): San Vicente (Argentina) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-san-vicente-ar-vs-sao-jose-br.html) | <https://www.aptologia.com/estudios/comparar-venta-san-vicente-ar-vs-sao-jose-br> |
 | [Venta en San Vicente (Argentina) vs Taubaté (Brasil): San Vicente (Argentina) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-san-vicente-ar-vs-taubate-br.html) | <https://www.aptologia.com/estudios/comparar-venta-san-vicente-ar-vs-taubate-br> |
+| [Venta en San Vicente (Argentina) vs Tomelloso (España): San Vicente (Argentina) es 1,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-san-vicente-ar-vs-tomelloso-es.html) | <https://www.aptologia.com/estudios/comparar-venta-san-vicente-ar-vs-tomelloso-es> |
 | [Venta en San Vicente (Argentina) vs Torres Novas (Portugal): Torres Novas (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-san-vicente-ar-vs-torres-novas-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-san-vicente-ar-vs-torres-novas-pt> |
 | [Venta en San Vicente (Argentina) vs Toulouse (Francia): Toulouse (Francia) es 1,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-san-vicente-ar-vs-toulouse-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-san-vicente-ar-vs-toulouse-fr> |
 | [Venta en San Vicente (Argentina) vs Troyes (Francia): San Vicente (Argentina) es 2,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-argentina-6626e/comparar-venta-san-vicente-ar-vs-troyes-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-san-vicente-ar-vs-troyes-fr> |
